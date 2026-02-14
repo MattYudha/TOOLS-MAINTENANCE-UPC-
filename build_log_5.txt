@@ -1,0 +1,32 @@
+
+> ups-app@0.0.0 build
+> tsc -b && vite build
+
+[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+Error: Cannot apply unknown utility class `border-border`
+    at onInvalidCandidate (C:\Users\ACER\Videos\FOLDER ALWI\ups-app\node_modules\tailwindcss\dist\lib.js:21:1511)
+    at Te (C:\Users\ACER\Videos\FOLDER ALWI\ups-app\node_modules\tailwindcss\dist\lib.js:16:36652)
+    at C:\Users\ACER\Videos\FOLDER ALWI\ups-app\node_modules\tailwindcss\dist\lib.js:21:355
+    at Rr (C:\Users\ACER\Videos\FOLDER ALWI\ups-app\node_modules\tailwindcss\dist\lib.js:3:1718)
+    at _ (C:\Users\ACER\Videos\FOLDER ALWI\ups-app\node_modules\tailwindcss\dist\lib.js:3:1377)
+    at $e (C:\Users\ACER\Videos\FOLDER ALWI\ups-app\node_modules\tailwindcss\dist\lib.js:21:172)
+    at un (C:\Users\ACER\Videos\FOLDER ALWI\ups-app\node_modules\tailwindcss\dist\lib.js:38:294)
+    at async cn (C:\Users\ACER\Videos\FOLDER ALWI\ups-app\node_modules\tailwindcss\dist\lib.js:38:631)
+    at async Xr (C:\Users\ACER\Videos\FOLDER ALWI\ups-app\node_modules\@tailwindcss\node\dist\index.js:10:3417)
+    at async I (C:\Users\ACER\Videos\FOLDER ALWI\ups-app\node_modules\@tailwindcss\postcss\dist\index.js:10:3977)
+[32mΓ£ô[39m 22 modules transformed.
+Γ£ù Build failed in 706ms
+error during build:
+[vite:css] [postcss] tailwindcss: C:/Users/ACER/Videos/FOLDER ALWI/ups-app/src/index.css:1:1: Cannot apply unknown utility class `border-border`
+file: C:/Users/ACER/Videos/FOLDER ALWI/ups-app/src/index.css:1:0
+    at Input.error (C:\Users\ACER\Videos\FOLDER ALWI\ups-app\node_modules\postcss\lib\input.js:135:16)
+    at Root.error (C:\Users\ACER\Videos\FOLDER ALWI\ups-app\node_modules\postcss\lib\node.js:146:32)
+    at Object.Once (C:\Users\ACER\Videos\FOLDER ALWI\ups-app\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)
+    at async LazyResult.runAsync (C:\Users\ACER\Videos\FOLDER ALWI\ups-app\node_modules\postcss\lib\lazy-result.js:293:11)
+    at async runPostCSS (file:///C:/Users/ACER/Videos/FOLDER%20ALWI/ups-app/node_modules/vite/dist/node/chunks/config.js:30145:19)
+    at async compilePostCSS (file:///C:/Users/ACER/Videos/FOLDER%20ALWI/ups-app/node_modules/vite/dist/node/chunks/config.js:30129:6)
+    at async compileCSS (file:///C:/Users/ACER/Videos/FOLDER%20ALWI/ups-app/node_modules/vite/dist/node/chunks/config.js:30059:26)
+    at async Object.handler (file:///C:/Users/ACER/Videos/FOLDER%20ALWI/ups-app/node_modules/vite/dist/node/chunks/config.js:29592:54)
+    at async transform (file:///C:/Users/ACER/Videos/FOLDER%20ALWI/ups-app/node_modules/rollup/dist/es/shared/node-entry.js:21246:16)
+    at async ModuleLoader.addModuleSource (file:///C:/Users/ACER/Videos/FOLDER%20ALWI/ups-app/node_modules/rollup/dist/es/shared/node-entry.js:21474:36)

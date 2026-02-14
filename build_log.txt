@@ -1,0 +1,85 @@
+
+> ups-app@0.0.0 build
+> tsc -b && vite build
+
+src/components/AiParser.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/components/BatteryDataGrid.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/BatteryDataGrid.tsx(3,1): error TS6133: 'TOTAL_BATTERIES' is declared but its value is never read.
+src/components/BatteryDataGrid.tsx(4,16): error TS6133: 'CardContent' is declared but its value is never read.
+src/components/ConfigForm.tsx(1,1): error TS6192: All imports in import declaration are unused.
+src/components/ConfigForm.tsx(5,24): error TS1484: 'Config' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/ConfigForm.tsx(12,60): error TS6133: 'watch' is declared but its value is never read.
+src/components/ConfigForm.tsx(23,11): error TS6133: 'onSubmit' is declared but its value is never read.
+src/components/MainLayout.tsx(41,70): error TS2322: Type '{ hidden: { opacity: number; y: number; }; show: { opacity: number; y: number; transition: { duration: number; ease: number[]; }; }; }' is not assignable to type 'Variants'.
+  Property 'show' is incompatible with index signature.
+    Type '{ opacity: number; y: number; transition: { duration: number; ease: number[]; }; }' is not assignable to type 'Variant'.
+      Type '{ opacity: number; y: number; transition: { duration: number; ease: number[]; }; }' is not assignable to type 'TargetAndTransition'.
+        Type '{ opacity: number; y: number; transition: { duration: number; ease: number[]; }; }' is not assignable to type '{ transition?: Transition<any> | undefined; transitionEnd?: ResolvedValues$1 | undefined; }'.
+          Types of property 'transition' are incompatible.
+            Type '{ duration: number; ease: number[]; }' is not assignable to type 'Transition<any> | undefined'.
+              Type '{ duration: number; ease: number[]; }' is not assignable to type 'TransitionWithValueOverrides<any>'.
+                Type '{ duration: number; ease: number[]; }' is not assignable to type 'ValueAnimationTransition<any>'.
+                  Types of property 'ease' are incompatible.
+                    Type 'number[]' is not assignable to type 'Easing | Easing[] | undefined'.
+                      Type 'number[]' is not assignable to type 'EasingFunction | Easing[]'.
+                        Type 'number[]' is not assignable to type 'Easing[]'.
+                          Type 'number' is not assignable to type 'Easing'.
+src/components/MainLayout.tsx(46,70): error TS2322: Type '{ hidden: { opacity: number; y: number; }; show: { opacity: number; y: number; transition: { duration: number; ease: number[]; }; }; }' is not assignable to type 'Variants'.
+  Property 'show' is incompatible with index signature.
+    Type '{ opacity: number; y: number; transition: { duration: number; ease: number[]; }; }' is not assignable to type 'Variant'.
+      Type '{ opacity: number; y: number; transition: { duration: number; ease: number[]; }; }' is not assignable to type 'TargetAndTransition'.
+        Type '{ opacity: number; y: number; transition: { duration: number; ease: number[]; }; }' is not assignable to type '{ transition?: Transition<any> | undefined; transitionEnd?: ResolvedValues$1 | undefined; }'.
+          Types of property 'transition' are incompatible.
+            Type '{ duration: number; ease: number[]; }' is not assignable to type 'Transition<any> | undefined'.
+              Type '{ duration: number; ease: number[]; }' is not assignable to type 'TransitionWithValueOverrides<any>'.
+                Type '{ duration: number; ease: number[]; }' is not assignable to type 'ValueAnimationTransition<any>'.
+                  Types of property 'ease' are incompatible.
+                    Type 'number[]' is not assignable to type 'Easing | Easing[] | undefined'.
+                      Type 'number[]' is not assignable to type 'EasingFunction | Easing[]'.
+                        Type 'number[]' is not assignable to type 'Easing[]'.
+                          Type 'number' is not assignable to type 'Easing'.
+src/components/MainLayout.tsx(51,86): error TS2322: Type '{ hidden: { opacity: number; y: number; }; show: { opacity: number; y: number; transition: { duration: number; ease: number[]; }; }; }' is not assignable to type 'Variants'.
+  Property 'show' is incompatible with index signature.
+    Type '{ opacity: number; y: number; transition: { duration: number; ease: number[]; }; }' is not assignable to type 'Variant'.
+      Type '{ opacity: number; y: number; transition: { duration: number; ease: number[]; }; }' is not assignable to type 'TargetAndTransition'.
+        Type '{ opacity: number; y: number; transition: { duration: number; ease: number[]; }; }' is not assignable to type '{ transition?: Transition<any> | undefined; transitionEnd?: ResolvedValues$1 | undefined; }'.
+          Types of property 'transition' are incompatible.
+            Type '{ duration: number; ease: number[]; }' is not assignable to type 'Transition<any> | undefined'.
+              Type '{ duration: number; ease: number[]; }' is not assignable to type 'TransitionWithValueOverrides<any>'.
+                Type '{ duration: number; ease: number[]; }' is not assignable to type 'ValueAnimationTransition<any>'.
+                  Types of property 'ease' are incompatible.
+                    Type 'number[]' is not assignable to type 'Easing | Easing[] | undefined'.
+                      Type 'number[]' is not assignable to type 'EasingFunction | Easing[]'.
+                        Type 'number[]' is not assignable to type 'Easing[]'.
+                          Type 'number' is not assignable to type 'Easing'.
+src/components/ReportPreview.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/components/ReportPreview.tsx(9,34): error TS6133: 'compressedImages' is declared but its value is never read.
+src/components/ui/button.tsx(52,18): error TS2322: Type '{ disabled?: boolean | undefined; form?: string | undefined; formAction?: string | ((formData: FormData) => void | Promise<void>) | undefined; formEncType?: string | undefined; ... 284 more ...; ref: ForwardedRef<...>; }' is not assignable to type 'Omit<HTMLMotionProps<"button">, "ref">'.
+  Types of property 'onDrag' are incompatible.
+    Type 'DragEventHandler<HTMLButtonElement> | undefined' is not assignable to type '((event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => void) | undefined'.
+      Type 'DragEventHandler<HTMLButtonElement>' is not assignable to type '(event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => void'.
+        Types of parameters 'event' and 'event' are incompatible.
+          Type 'MouseEvent | TouchEvent | PointerEvent' is not assignable to type 'DragEvent<HTMLButtonElement>'.
+            Type 'MouseEvent' is missing the following properties from type 'DragEvent<HTMLButtonElement>': dataTransfer, nativeEvent, isDefaultPrevented, isPropagationStopped, persist
+src/components/ui/button.tsx(61,14): error TS2322: Type '{ disabled?: boolean | undefined; form?: string | undefined; formAction?: string | ((formData: FormData) => void | Promise<void>) | undefined; formEncType?: string | undefined; ... 286 more ...; transition: { ...; }; }' is not assignable to type 'Omit<HTMLMotionProps<"button">, "ref">'.
+  Types of property 'onDrag' are incompatible.
+    Type 'DragEventHandler<HTMLButtonElement> | undefined' is not assignable to type '((event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => void) | undefined'.
+      Type 'DragEventHandler<HTMLButtonElement>' is not assignable to type '(event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => void'.
+        Types of parameters 'event' and 'event' are incompatible.
+          Type 'MouseEvent | TouchEvent | PointerEvent' is not assignable to type 'DragEvent<HTMLButtonElement>'.
+            Type 'MouseEvent' is missing the following properties from type 'DragEvent<HTMLButtonElement>': dataTransfer, nativeEvent, isDefaultPrevented, isPropagationStopped, persist
+src/context/AppContext.tsx(1,56): error TS1484: 'ReactNode' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/context/AppContext.tsx(2,10): error TS1484: 'AppState' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/context/AppContext.tsx(2,20): error TS1484: 'Config' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/context/AppContext.tsx(2,28): error TS1484: 'BatteryRow' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/context/AppContext.tsx(2,40): error TS1484: 'PhotoMapping' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useSession.ts(3,10): error TS1484: 'AppState' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useSession.ts(3,10): error TS6133: 'AppState' is declared but its value is never read.
+src/hooks/useSession.ts(3,20): error TS1484: 'Config' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useSession.ts(3,28): error TS1484: 'BatteryRow' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/utils/mapping.ts(1,27): error TS1484: 'PhotoMapping' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/utils/normalizer.ts(1,10): error TS1484: 'BatteryRow' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/utils/normalizer.ts(1,22): error TS1484: 'NormalizedBatteryData' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/utils/normalizer.ts(1,45): error TS6133: 'TOTAL_BATTERIES' is declared but its value is never read.
+src/utils/parser.ts(1,10): error TS1484: 'BatteryRow' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/utils/types.ts(7,13): error TS1294: This syntax is not allowed when 'erasableSyntaxOnly' is enabled.
