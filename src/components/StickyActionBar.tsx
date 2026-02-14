@@ -30,7 +30,7 @@ export function StickyActionBar() {
 
     return (
         <div className="fixed bottom-0 left-0 md:left-64 right-0 p-2 md:p-4 bg-background/95 backdrop-blur-md border-t border-border z-50 flex flex-col-reverse md:flex-row items-center justify-between gap-2 md:gap-4 no-print shadow-[0_-5px_20px_rgba(0,0,0,0.5)] transition-all duration-300">
-            <div className="flex w-full md:w-auto gap-2 items-center justify-between md:justify-start">
+            <div className="hidden md:flex w-full md:w-auto gap-2 items-center justify-between md:justify-start">
                 <Button variant="ghost" size="sm" onClick={handleReset} disabled={isGenerating} className="text-muted-foreground hover:text-destructive gap-2 h-10 px-2 md:px-4">
                     <RotateCcw className="w-4 h-4" /> <span className="inline md:inline">Reset</span>
                 </Button>
