@@ -50,15 +50,22 @@ export function PhotoUploader() {
 
     return (
         <Card className="w-full">
-            <CardHeader className="flex flex-row items-center justify-between border-b border-border/50 bg-secondary/10 pb-4">
-                <div>
+            <CardHeader className="border-b border-border/50 bg-secondary/10 pb-4">
+                <div className="flex items-center justify-between">
                     <CardTitle className="tracking-tight">Photo Documentation</CardTitle>
-                    <p className="text-sm text-muted-foreground mt-1 font-mono">
-                        Target: Upload 32 battery photos. Standardize filenames (e.g., 'Battery-01.jpg') for auto-mapping.
-                    </p>
+                    {/* Mobile Counter */}
+                    <div className="md:hidden">
+                        <span className={`text-xl font-mono font-bold ${filledCount === 32 ? 'text-accent-acid' : filledCount === 0 ? 'text-muted-foreground' : 'text-primary'}`}>
+                            {String(filledCount).padStart(2, '0')}<span className="text-muted-foreground/30 text-sm">/</span>{TOTAL_BATTERIES}
+                        </span>
+                    </div>
                 </div>
-                <div className="flex items-center gap-4">
-                    <div className="text-right">
+                <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mt-2">
+                    <p className="text-xs md:text-sm text-muted-foreground font-mono">
+                        Target: Upload 32 battery photos. Standardize filenames for auto-mapping.
+                    </p>
+                    {/* Desktop Counter */}
+                    <div className="hidden md:block text-right">
                         <span className={`text-3xl font-mono font-bold ${filledCount === 32 ? 'text-accent-acid' : filledCount === 0 ? 'text-muted-foreground' : 'text-primary'}`}>
                             {String(filledCount).padStart(2, '0')}<span className="text-muted-foreground/30 text-lg">/</span>{TOTAL_BATTERIES}
                         </span>
@@ -68,7 +75,7 @@ export function PhotoUploader() {
             <CardContent className="pt-6">
                 {/* ACTION BAR */}
                 <div className="mb-6">
-                    <div className="relative group cursor-pointer border-2 border-dashed border-border hover:border-accent-acid/50 hover:bg-accent-acid/5 transition-all rounded-lg p-8 text-center">
+                    <div className="relative group cursor-pointer border-2 border-dashed border-border hover:border-accent-acid/50 hover:bg-accent-acid/5 transition-all rounded-lg p-4 md:p-8 text-center">
                         <input
                             type="file"
                             multiple
@@ -89,7 +96,7 @@ export function PhotoUploader() {
                 </div>
 
                 {/* GRID */}
-                <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-8 gap-3">
+                <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-8 gap-2 md:gap-3">
                     {Array.from({ length: TOTAL_BATTERIES }).map((_, i) => {
                         const file = photoMapping[i];
                         const hasFile = !!file;
